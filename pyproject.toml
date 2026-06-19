@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repostar"
+version = "0.1.0"
+description = "Open-source launch kit generator and star-readiness auditor."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "JFGAtlas" }]
+keywords = ["github", "opensource", "launch", "readme", "developer-tools"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+repostar = "repostar.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["repostar*"]
+
+[tool.ruff]
+line-length = 100
